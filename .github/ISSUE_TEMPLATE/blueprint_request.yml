@@ -1,0 +1,33 @@
+name: "Request an engineering blueprint"
+description: "Propose reusable engineering knowledge"
+title: "[blueprint-request] "
+labels: ["blueprint-request"]
+body:
+  - type: textarea
+    id: technology
+    attributes:
+      label: "Technology or architecture"
+      description: "Framework, SDK, version or architectural pattern"
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: "Desired engineering outcome"
+      description: "What should be materialized?"
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: "Verification expectations"
+      description: "How should the outcome be verified?"
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public disclosure
+      options:
+        - label: I have removed credentials, private data and proprietary information.
+          required: true

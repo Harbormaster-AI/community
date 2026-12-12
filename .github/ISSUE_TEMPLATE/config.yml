@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask the Engineering Community
+    url: https://github.com/Harbormaster-AI/community/discussions
+    about: Questions, installation assistance and engineering guidance.
+  - name: Security and confidential reporting
+    url: https://github.com/Harbormaster-AI/community/blob/HEAD/SECURITY.md
+    about: Do not disclose vulnerabilities or sensitive data publicly.

@@ -1,0 +1,40 @@
+name: "Report a defect"
+description: "Report a reproducible Harbormaster problem"
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: "Environment and versions"
+      description: "AI client, MCP/SDK version, OS and platform edition"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected behavior"
+      description: "What should happen?"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Actual behavior"
+      description: "What happened?"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Reproduction steps"
+      description: "Minimal reproducible steps and sanitized evidence"
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public disclosure
+      options:
+        - label: I have removed credentials, private data and proprietary information.
+          required: true

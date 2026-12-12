@@ -1,0 +1,33 @@
+name: "Request a capability"
+description: "Suggest a platform improvement"
+title: "[enhancement] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: "Engineering objective"
+      description: "What are you trying to accomplish?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Requested capability"
+      description: "Describe the desired behavior and alternatives"
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: "Engineering value"
+      description: "Who benefits and why?"
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public disclosure
+      options:
+        - label: I have removed credentials, private data and proprietary information.
+          required: true

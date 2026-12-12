@@ -1,0 +1,20 @@
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Engineering objective or discussion topic
+      description: Describe what you want to accomplish or share.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and relevant details
+      description: Include relevant technologies, versions, questions or lessons learned. Remove sensitive information.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public disclosure
+      options:
+        - label: I have reviewed this content for secrets and private information.
+          required: true
